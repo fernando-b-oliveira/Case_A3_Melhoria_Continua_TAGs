@@ -48,7 +48,7 @@ flowchart LR
 ## 6. Resultados Verificados (Check)
 - **Tempo de processamento (máquina):** **<3 segundos/documento**.
 - **Tempo de ciclo total (com conferência visual rápida):** **~15–20 segundos/documento** (frente a 12–15 min no método manual).
-- **Capacidade liberada:** **~15 a 20 horas/mês** (volume médio de 70–90 docs/mês) redirecionadas para engenharia.
+- **Capacidade liberada:** **~15 a 20 horas/mês** (faixa típica para 70–90 docs/mês; intervalo teórico de 14–22 h/mês) redirecionadas para engenharia.
 - **Tratamento de exceções:** documentos escaneados com baixa legibilidade no OCR são sinalizados para conferência humana, evitando classificação incorreta silenciosa.
 
 ## 7. Padronização & Governança (Act / PDCA)
